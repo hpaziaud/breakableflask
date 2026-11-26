@@ -1,0 +1,5 @@
+.git
+.github
+*.md
+COPYRIGHT.txt
+database-requirements.txt
